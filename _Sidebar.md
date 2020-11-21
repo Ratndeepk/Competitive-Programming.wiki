@@ -18,3 +18,13 @@
 * https://leetcode.com/problems/search-in-rotated-sorted-array/
 * https://practice.geeksforgeeks.org/problems/count-squares3649/1
 
+# Day 3 (450Q Babbar) 
+* https://www.geeksforgeeks.org/move-negative-numbers-beginning-positive-end-constant-extra-space/ (Only Editorial Available) 
+* https://practice.geeksforgeeks.org/problems/union-of-two-arrays/0
+* https://www.geeksforgeeks.org/print-all-the-duplicates-in-the-input-string/ (Only Editorial Available) 
+* Why Strings are immutable? (Upload Reason)  
+* https://practice.geeksforgeeks.org/problems/reverse-a-linked-list/1 (Try both iterative & recursive)
+* https://practice.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1 (Vip)
+* https://practice.geeksforgeeks.org/problems/detect-loop-in-linked-list/1 
+* https://practice.geeksforgeeks.org/problems/remove-loop-in-linked-list/1  
+
