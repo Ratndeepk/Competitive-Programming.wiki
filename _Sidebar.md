@@ -36,3 +36,10 @@
 * https://practice.geeksforgeeks.org/problems/row-with-max-1s0023/1
 * https://practice.geeksforgeeks.org/problems/rat-in-a-maze-problem/1 (Backtracking) 
 
+## Day 5 (450Q Babbar) 🚀
+* https://leetcode.com/problems/count-and-say/
+* https://www.programiz.com/java-programming/examples/check-valid-shuffle-of-strings
+* https://www.geeksforgeeks.org/a-program-to-check-if-strings-are-rotations-of-each-other/
+* https://practice.geeksforgeeks.org/problems/max-rectangle/1
+* https://practice.geeksforgeeks.org/problems/sorted-matrix/0
+* https://practice.geeksforgeeks.org/problems/n-queen-problem/0 (Backtracking)
