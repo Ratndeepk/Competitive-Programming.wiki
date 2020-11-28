@@ -43,3 +43,12 @@
 * https://practice.geeksforgeeks.org/problems/max-rectangle/1
 * https://practice.geeksforgeeks.org/problems/sorted-matrix/0
 * https://practice.geeksforgeeks.org/problems/n-queen-problem/0 (Backtracking)
+
+## Day 6 (450Q Babbar)
+* https://leetcode.com/problems/jump-game-ii/
+* https://practice.geeksforgeeks.org/problems/middle-of-three2926/1
+* https://www.geeksforgeeks.org/find-first-node-of-loop-in-a-linked-list/
+* https://practice.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1
+* https://practice.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1
+* https://www.geeksforgeeks.org/create-a-mirror-tree-from-the-given-binary-tree/
+* https://www.techiedelight.com/inorder-tree-traversal-iterative-recursive/
