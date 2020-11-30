@@ -52,3 +52,10 @@
 * https://practice.geeksforgeeks.org/problems/remove-duplicates-from-an-unsorted-linked-list/1
 * https://www.geeksforgeeks.org/create-a-mirror-tree-from-the-given-binary-tree/
 * https://www.techiedelight.com/inorder-tree-traversal-iterative-recursive/
+
+## Day 7 (450Q Babbar) 🚀
+* https://practice.geeksforgeeks.org/problems/coin-change2448/1
+* https://practice.geeksforgeeks.org/problems/ncr1019/1
+* https://practice.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1
+* https://practice.geeksforgeeks.org/problems/max-rectangle/1
+* https://practice.geeksforgeeks.org/problems/longest-palindrome-in-a-string/0
