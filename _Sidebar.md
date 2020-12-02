@@ -59,3 +59,12 @@
 * https://practice.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1
 * https://practice.geeksforgeeks.org/problems/max-rectangle/1
 * https://practice.geeksforgeeks.org/problems/longest-palindrome-in-a-string/0
+
+## Day 8 (450Q Babbar) 🚀
+* https://leetcode.com/problems/find-the-duplicate-number/
+* https://practice.geeksforgeeks.org/problems/merge-two-sorted-arrays5135/1
+* https://practice.geeksforgeeks.org/problems/middle-of-three2926/1
+* https://www.geeksforgeeks.org/move-last-element-to-front-of-a-given-linked-list/
+* https://practice.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1
+* https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1
+* https://practice.geeksforgeeks.org/problems/intersection-of-two-sorted-linked-lists/1
