@@ -68,3 +68,11 @@
 * https://practice.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1
 * https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1
 * https://practice.geeksforgeeks.org/problems/intersection-of-two-sorted-linked-lists/1
+
+## Day 9 (450Q Babbar) 🚀
+* https://www.techiedelight.com/preorder-tree-traversal-iterative-recursive/
+* https://www.techiedelight.com/postorder-tree-traversal-iterative-recursive/
+* https://www.geeksforgeeks.org/binary-search-tree-set-1-search-and-insertion/
+* https://leetcode.com/problems/delete-node-in-a-bst/
+* https://practice.geeksforgeeks.org/problems/minimum-element-in-bst/1
+* https://www.geeksforgeeks.org/permutation-coefficient/
