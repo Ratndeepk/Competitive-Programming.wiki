@@ -76,3 +76,11 @@
 * https://leetcode.com/problems/delete-node-in-a-bst/
 * https://practice.geeksforgeeks.org/problems/minimum-element-in-bst/1
 * https://www.geeksforgeeks.org/permutation-coefficient/
+
+## Day 10 (450Q Babbar) 🚀
+* https://www.geeksforgeeks.org/program-nth-catalan-number/
+* https://www.geeksforgeeks.org/graph-and-its-representations/
+* https://practice.geeksforgeeks.org/problems/bfs-traversal-of-graph/1
+* https://www.geeksforgeeks.org/depth-first-search-or-dfs-for-a-graph/
+* https://www.geeksforgeeks.org/detect-cycle-in-a-graph/
+* https://practice.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
