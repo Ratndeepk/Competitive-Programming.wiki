@@ -93,3 +93,10 @@
 * https://practice.geeksforgeeks.org/problems/permutations-of-a-given-string/0
 * https://practice.geeksforgeeks.org/problems/middle-of-three2926/1
 * https://practice.geeksforgeeks.org/problems/find-missing-and-repeating2512/1
+
+## Day 12 (450Q Babbar) 🚀
+* https://practice.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1
+* https://practice.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1
+* https://practice.geeksforgeeks.org/problems/huffman-encoding/0
+* https://practice.geeksforgeeks.org/problems/word-break-part-2/0
+* https://leetcode.com/problems/remove-invalid-parentheses/
