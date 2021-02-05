@@ -107,3 +107,10 @@
 * https://practice.geeksforgeeks.org/problems/right-view-of-binary-tree/1
 * https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1
 * https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1
+
+## Day 14 (450Q Babbar) 🚀
+* https://practice.geeksforgeeks.org/problems/zigzag-tree-traversal/1
+* https://practice.geeksforgeeks.org/problems/check-for-balanced-tree/1
+* https://www.geeksforgeeks.org/diagonal-traversal-of-binary-tree/
+* https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1
+* https://www.geeksforgeeks.org/construct-binary-tree-string-bracket-representation/
